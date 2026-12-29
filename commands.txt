@@ -1,0 +1,5 @@
+javac Protocol.java
+
+java Server 1250
+
+java Client localhost 1250 input.txt output.txt 4 nm
